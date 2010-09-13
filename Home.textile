@@ -1,1 +1,4 @@
 Welcome to the lilypond.tmbundle wiki!
+
+Open Questions
+1. What is a summary of what this bundle can do ? I currently see - a new Template under the File->New menu, and a few snippets under the Bundles->LilyPond menu. What else does it do ?
